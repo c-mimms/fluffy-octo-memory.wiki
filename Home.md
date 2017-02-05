@@ -2,7 +2,7 @@ Ideas:
 * Persistent Museum Trivia
 * Warmer / Colder GPS
 * Clippy for writing passive / diplomatic emails
-* Nose touching pushup tracking app
+* [[Nose touching pushup tracking app|]]
 * CriticMatch - Netflix recommendations from professional critics matched to your tastes
 * Logic gate game
 * Programming robot game
