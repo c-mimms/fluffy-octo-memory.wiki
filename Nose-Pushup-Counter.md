@@ -1,3 +1,6 @@
+Javascript:
+[Here's](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) a guided on drawing using the canvas element.
+
 Features:
 * Clicking increases a counter
 * Background fades to black over time
